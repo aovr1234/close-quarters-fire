@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Close Quarters Fire</name>
+  <author>Anonymous</author>
+  <packageId>closequarters.fire</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+  </loadAfter>
+  <description>Guns can be fired at adjacent enemies instead of being used as clubs. Long guns (range over 27) take longer to aim point-blank. Launchers, grenades, miniguns, flame and beam weapons are unchanged.</description>
+</ModMetaData>
