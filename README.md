@@ -1,5 +1,7 @@
 # Close Quarters Fire
 
+**[Download Close Quarters Fire (ZIP)](https://github.com/aovr1234/close-quarters-fire/releases/latest/download/CloseQuartersFire-1.0.0.zip)** for RimWorld 1.7. Unzip it into the `Mods` folder; you also need Harmony (see Install).
+
 A RimWorld 1.7 mod: colonists with guns shoot adjacent enemies instead of clubbing them.
 
 ## What changes
